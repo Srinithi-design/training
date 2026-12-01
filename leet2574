@@ -1,0 +1,41 @@
+
+#include <stdio.h>
+#include <stdlib.h>
+
+int main() {
+    int n;
+
+    printf("Enter array size: ");
+    scanf("%d", &n);
+
+    int nums[n], answer[n];
+
+    printf("Enter array elements:\n");
+    for (int i = 0; i < n; i++) {
+        scanf("%d", &nums[i]);
+    }
+
+    for (int i = 0; i < n; i++) {
+        int leftSum = 0;
+        int rightSum = 0;
+
+        // Calculate left sum
+        for (int j = 0; j < i; j++) {
+            leftSum += nums[j];
+        }
+
+        // Calculate right sum
+        for (int j = i + 1; j < n; j++) {
+            rightSum += nums[j];
+        }
+
+        answer[i] = abs(leftSum - rightSum);
+    }
+
+    printf("Answer: ");
+    for (int i = 0; i < n; i++) {
+        printf("%d ", answer[i]);
+    }
+
+    return 0;
+}
