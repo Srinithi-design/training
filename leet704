@@ -1,0 +1,23 @@
+int search(int* nums, int numsSize, int target) {
+  int l=0,b=numsSize-1;
+   while(l<=b)
+   {
+    int mid=(l+b)/2;
+    if(nums[mid]==target)
+    {
+        return mid;
+    }
+    if (nums[mid]<target
+    {
+        l=mid+1;
+    }
+    else
+    {
+        b=mid-1;
+    }
+    
+   }
+       return -1;
+
+   
+}
