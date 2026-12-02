@@ -4,10 +4,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/Srinithi-design/training/tree/master/0001-two-sum) |
 | [0169-majority-element](https://github.com/Srinithi-design/training/tree/master/0169-majority-element) |
 ## Hash Table
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/Srinithi-design/training/tree/master/0001-two-sum) |
 | [0169-majority-element](https://github.com/Srinithi-design/training/tree/master/0169-majority-element) |
 | [0387-first-unique-character-in-a-string](https://github.com/Srinithi-design/training/tree/master/0387-first-unique-character-in-a-string) |
 ## Divide and Conquer
