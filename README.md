@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/Srinithi-design/training/tree/master/0001-two-sum) |
 | [0004-median-of-two-sorted-arrays](https://github.com/Srinithi-design/training/tree/master/0004-median-of-two-sorted-arrays) |
+| [0118-pascals-triangle](https://github.com/Srinithi-design/training/tree/master/0118-pascals-triangle) |
 | [0169-majority-element](https://github.com/Srinithi-design/training/tree/master/0169-majority-element) |
 ## Hash Table
 |  |
@@ -70,6 +71,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/Srinithi-design/training/tree/master/0005-longest-palindromic-substring) |
+| [0118-pascals-triangle](https://github.com/Srinithi-design/training/tree/master/0118-pascals-triangle) |
 ## Manacher
 |  |
 | ------- |
