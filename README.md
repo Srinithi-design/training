@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/Srinithi-design/training/tree/master/0001-two-sum) |
 | [0141-linked-list-cycle](https://github.com/Srinithi-design/training/tree/master/0141-linked-list-cycle) |
 | [0169-majority-element](https://github.com/Srinithi-design/training/tree/master/0169-majority-element) |
+| [0202-happy-number](https://github.com/Srinithi-design/training/tree/master/0202-happy-number) |
 | [0387-first-unique-character-in-a-string](https://github.com/Srinithi-design/training/tree/master/0387-first-unique-character-in-a-string) |
 ## Divide and Conquer
 |  |
@@ -59,10 +60,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/Srinithi-design/training/tree/master/0005-longest-palindromic-substring) |
 | [0141-linked-list-cycle](https://github.com/Srinithi-design/training/tree/master/0141-linked-list-cycle) |
+| [0202-happy-number](https://github.com/Srinithi-design/training/tree/master/0202-happy-number) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
 | [0141-linked-list-cycle](https://github.com/Srinithi-design/training/tree/master/0141-linked-list-cycle) |
+| [0202-happy-number](https://github.com/Srinithi-design/training/tree/master/0202-happy-number) |
 ## Binary Search
 |  |
 | ------- |
@@ -80,4 +83,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0009-palindrome-number](https://github.com/Srinithi-design/training/tree/master/0009-palindrome-number) |
+| [0202-happy-number](https://github.com/Srinithi-design/training/tree/master/0202-happy-number) |
 <!---LeetCode Topics End-->
